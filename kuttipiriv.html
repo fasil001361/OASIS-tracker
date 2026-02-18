@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kuttipiriv - Club Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Kuttipiriv</h1>
+        <p class="subtitle">Group Collections & Details</p>
+    </header>
+
+    <main class="container">
+
+        <div class="form-container">
+
+            <!-- Book Number -->
+            <div class="input-group">
+                <label>Book Number</label>
+                <input type="number" id="bookNumber" placeholder="Enter Book Number">
+            </div>
+
+            <!-- Range Section -->
+            <div id="rangeSection" class="hidden">
+
+                <div class="input-group">
+                    <label>Starting Page</label>
+                    <input type="number" id="startNumber" placeholder="Page No.">
+                </div>
+
+                <div class="input-group">
+                    <label>Upto</label>
+                    <input type="number" id="uptoNumber" placeholder="Page No.">
+                </div>
+
+                <div class="input-group">
+                    <label>Ending Page</label>
+                    <input type="number" id="endNumber" placeholder="Page No.">
+                </div>
+
+                <button id="confirmRangeBtn" class="action-btn">Confirm</button>
+            </div>
+
+            <!-- Finance Section -->
+            <div id="financeSection" class="hidden">
+
+                <div class="input-group">
+                    <label>Total</label>
+                    <input type="number" id="totalAmount" placeholder="₹">
+                </div>
+
+                <div class="input-group">
+                    <label>Online</label>
+                    <input type="number" id="onlinePayment" placeholder="₹">
+                </div>
+
+                <div class="input-group">
+                    <label>Expenses</label>
+                    <input type="number" id="expenses" placeholder="₹">
+                </div>
+
+                <div class="results-display">
+                    <p id="liquidDisplay">Liquid = ₹0.00</p>
+                    <p id="finalTotalDisplay">Total: ₹0.00</p>
+                </div>
+
+                <button id="saveExportBtn" class="action-btn success">
+                    Save Data
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="kuttipiriv.js"></script>
+
+</body>
+
+</html>
